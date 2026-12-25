@@ -1,22 +1,4 @@
-*.iml
-.kotlin
-.gradle
-**/build/
-xcuserdata
-!src/**/build/
-local.properties
-.idea
 .DS_Store
-captures
-.externalNativeBuild
-.cxx
-node_modules/
-*.xcodeproj/*
-!*.xcodeproj/project.pbxproj
-!*.xcodeproj/xcshareddata/
-!*.xcodeproj/project.xcworkspace/
-!*.xcworkspace/contents.xcworkspacedata
-**/xcshareddata/WorkspaceSettings.xcsettings
 
 # Unity
 MoonResidenceUnity/[Ll]ibrary/
@@ -30,6 +12,7 @@ MoonResidenceUnity/*.csproj
 MoonResidenceUnity/*.sln
 MoonResidenceUnity/.vs/
 MoonResidenceUnity/.vscode/
+MoonResidenceUnity/.idea/
 
 # art sources (downloaded, not committed)
 art-src/downloads/

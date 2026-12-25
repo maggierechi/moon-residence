@@ -4,7 +4,7 @@ A chill home on the Moon, built around community and learning. You live in your 
 
 ## Where we are
 
-**v0.1, Kotlin Multiplatform prototype** (`shared/`, `androidApp/`, `iosApp/`). It proved the flow (Moon, pod, keys, helmet, rover, Apollo 11 site), but a hand-written 3D renderer on a Compose canvas can't get close to realistic, and the driving wasn't smooth. It stays in the repo for reference.
+**v0.1, Kotlin Multiplatform prototype.** It proved the flow (Moon, pod, keys, helmet, rover, Apollo 11 site), but a hand-written 3D renderer couldn't look realistic, and the driving wasn't smooth. It was removed from the repository; it is still in the git history (commit `be674d7`).
 
 **v0.2, Unity prototype** (`MoonResidenceUnity/`, made from the scripts in `art-src/`). It plays the same flow with real 3D: lights, shadows, reflections, post-processing, and a rigged, animated avatar.
 
