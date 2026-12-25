@@ -1,0 +1,107 @@
+# Builds the iPhone version of the Unity app in the cloud, so the Mac only needs Xcode.
+# Result: an artifact "MoonResidence-iOS-Xcode" holding the Xcode project (Unity-iPhone.xcodeproj).
+# Needs one repository secret: UNITY_LICENSE, the contents of a Unity licence file (Unity_lic.ulf).
+name: Unity iPhone build
+
+on:
+  push:
+    branches: [claude/unity-prototype]
+    paths:
+      - "MoonResidenceUnity/**"
+      - ".github/workflows/unity-ios.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: unity-ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      UNITY_IMAGE: unityci/editor:ubuntu-6000.3.0f1-ios-3
+      PROJECT: MoonResidenceUnity
+    steps:
+      - name: Check the Unity licence is set
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        run: |
+          if [ -z "$UNITY_LICENSE" ]; then
+            echo "::error title=Unity licence missing::Add the repository secret UNITY_LICENSE (Settings > Secrets and variables > Actions), then re-run this job."
+            exit 1
+          fi
+
+      - name: Free disk space for the Unity image
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          docker image prune -af > /dev/null
+          df -h /
+
+      - uses: actions/checkout@v4
+
+      - name: Restore Unity's import cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.PROJECT }}/Library
+          key: unity-library-ios-${{ hashFiles(format('{0}/Assets/**', env.PROJECT), format('{0}/Packages/**', env.PROJECT), format('{0}/ProjectSettings/**', env.PROJECT)) }}
+          restore-keys: unity-library-ios-
+
+      - name: Pull the Unity editor image
+        run: docker pull "$UNITY_IMAGE"
+
+      - name: Build the Xcode project with Unity
+        id: build
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/lic"
+          printf '%s' "$UNITY_LICENSE" > "$RUNNER_TEMP/lic/Unity_lic.ulf"
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE:/work" -v "$RUNNER_TEMP/lic:/lic:ro" -w /work \
+            "$UNITY_IMAGE" bash -c '
+              mkdir -p /root/.local/share/unity3d/Unity
+              cp /lic/Unity_lic.ulf /root/.local/share/unity3d/Unity/Unity_lic.ulf
+              unity-editor -batchmode -nographics -quit -manualLicenseFile /lic/Unity_lic.ulf -logFile /work/unity-activate.log || true
+              unity-editor -batchmode -nographics -quit \
+                -projectPath /work/'"$PROJECT"' -buildTarget iOS \
+                -executeMethod MoonResidence.EditorTools.MoonBuild.BatchIOS \
+                -logFile /work/unity-build.log
+            '
+          rm -f "$RUNNER_TEMP/lic/Unity_lic.ulf"
+
+      - name: Report Unity errors
+        if: always()
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" "$GITHUB_WORKSPACE"
+          pattern='error CS[0-9]+|Moon Residence:|Scripts have compiler errors|Error building Player|BuildFailedException|Exception:|NullReference|[Ll]icen[cs]e.*([Ff]ail|[Ee]rror|[Ii]nvalid|[Nn]o valid)|Build (succeeded|failed)|executeMethod'
+          lines=""
+          for f in unity-activate.log unity-build.log; do
+            [ -f "$f" ] || { lines+="$f: (no log written)"$'\n'; continue; }
+            lines+="$(grep -E "$pattern" "$f" | awk '!seen[$0]++' | head -n 80 | sed "s|^|$f: |")"$'\n'
+            lines+="$f (last lines):"$'\n'"$(tail -n 15 "$f")"$'\n'
+          done
+          { echo '```'; printf '%s' "$lines"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          level=notice
+          [ "${{ steps.build.outcome }}" = "success" ] || level=error
+          msg=$(printf '%s' "$lines" | head -c 60000 | sed -e 's/%/%25/g' -e 's/\r//g' | awk 'BEGIN{ORS="%0A"}{print}')
+          echo "::$level title=Unity log::$msg"
+
+      - name: Upload the Xcode project
+        if: steps.build.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: MoonResidence-iOS-Xcode
+          path: ${{ env.PROJECT }}/Builds/iOS
+          retention-days: 14
+
+      - name: Upload the Unity logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-logs
+          path: |
+            unity-activate.log
+            unity-build.log
+          if-no-files-found: ignore
+          retention-days: 14
