@@ -17,3 +17,21 @@ node_modules/
 !*.xcodeproj/project.xcworkspace/
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
+
+# Unity
+MoonResidenceUnity/[Ll]ibrary/
+MoonResidenceUnity/[Tt]emp/
+MoonResidenceUnity/[Oo]bj/
+MoonResidenceUnity/[Ll]ogs/
+MoonResidenceUnity/[Uu]ser[Ss]ettings/
+MoonResidenceUnity/[Bb]uild*/
+MoonResidenceUnity/[Mm]emory[Cc]aptures/
+MoonResidenceUnity/*.csproj
+MoonResidenceUnity/*.sln
+MoonResidenceUnity/.vs/
+MoonResidenceUnity/.vscode/
+
+# art sources (downloaded, not committed)
+art-src/downloads/
+__pycache__/
+*.blend1

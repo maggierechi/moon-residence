@@ -1,0 +1,302 @@
+{
+ "MR_Aluminium": {
+  "alphaClip": false,
+  "baseColor": [
+   0.78,
+   0.79,
+   0.8,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 1.0,
+  "normalStrength": 0.4,
+  "roughMul": 1.0,
+  "roughness": 0.35,
+  "source": {
+   "nor": "$SOURCES/ph/textures/metal_plate/metal_plate_nor_gl_1k.jpg",
+   "rough": "$SOURCES/ph/textures/metal_plate/metal_plate_rough_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_Canvas": {
+  "alphaClip": false,
+  "baseColor": [
+   0.85,
+   0.84,
+   0.8,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughMul": 1.0,
+  "roughness": 0.9,
+  "source": {
+   "nor": "$SOURCES/ph/textures/rough_linen/rough_linen_nor_gl_1k.jpg",
+   "rough": "$SOURCES/ph/textures/rough_linen/rough_linen_rough_1k.jpg"
+  },
+  "tiling": [
+   3,
+   3
+  ],
+  "transparent": false
+ },
+ "MR_DarkMetal": {
+  "alphaClip": false,
+  "baseColor": [
+   0.12,
+   0.12,
+   0.13,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.9,
+  "normalStrength": 1.0,
+  "roughness": 0.3,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_GoldFoil": {
+  "alphaClip": false,
+  "baseColor": [
+   1.0,
+   0.72,
+   0.3,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 1.0,
+  "normalStrength": 1.0,
+  "roughness": 0.25,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_HelmetWhite": {
+  "alphaClip": false,
+  "baseColor": [
+   0.95,
+   0.95,
+   0.94,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.35,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_Lavender": {
+  "alphaClip": false,
+  "baseColor": [
+   0.62,
+   0.52,
+   0.86,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.4,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_LavenderGloss": {
+  "alphaClip": false,
+  "baseColor": [
+   0.62,
+   0.52,
+   0.86,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.2,
+  "normalStrength": 1.0,
+  "roughness": 0.2,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_LedCool": {
+  "alphaClip": false,
+  "baseColor": [
+   0.9,
+   0.95,
+   1.0,
+   1.0
+  ],
+  "doubleSided": false,
+  "emission": [
+   0.9,
+   0.95,
+   1.0
+  ],
+  "emissionStrength": 10,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.2,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_LedRed": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   0.1,
+   0.05,
+   1.0
+  ],
+  "doubleSided": false,
+  "emission": [
+   1,
+   0.08,
+   0.04
+  ],
+  "emissionStrength": 6,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.3,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_Screen": {
+  "alphaClip": false,
+  "baseColor": [
+   0.05,
+   0.08,
+   0.12,
+   1.0
+  ],
+  "doubleSided": false,
+  "emission": [
+   0.35,
+   0.75,
+   1.0
+  ],
+  "emissionStrength": 3,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.1,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_SeatLeather": {
+  "alphaClip": false,
+  "baseColor": [
+   0.95,
+   0.95,
+   0.94,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughMul": 1.0,
+  "roughness": 0.5,
+  "source": {
+   "nor": "$SOURCES/ph/textures/leather_white/leather_white_nor_gl_1k.jpg",
+   "rough": "$SOURCES/ph/textures/leather_white/leather_white_rough_1k.jpg"
+  },
+  "tiling": [
+   2,
+   2
+  ],
+  "transparent": false
+ },
+ "MR_Steel": {
+  "alphaClip": false,
+  "baseColor": [
+   0.75,
+   0.75,
+   0.76,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 1.0,
+  "normalStrength": 1.0,
+  "roughness": 0.25,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_TireMesh": {
+  "alphaClip": false,
+  "baseColor": [
+   0.6,
+   0.6,
+   0.6,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.9,
+  "normalStrength": 1.0,
+  "roughMul": 1.0,
+  "roughness": 0.4,
+  "source": {
+   "nor": "$SOURCES/ph/textures/metal_plate/metal_plate_nor_gl_1k.jpg",
+   "rough": "$SOURCES/ph/textures/metal_plate/metal_plate_rough_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_Titanium": {
+  "alphaClip": false,
+  "baseColor": [
+   0.55,
+   0.55,
+   0.58,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 1.0,
+  "normalStrength": 1.0,
+  "roughness": 0.3,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ }
+}

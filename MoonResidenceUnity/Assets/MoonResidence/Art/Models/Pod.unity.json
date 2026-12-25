@@ -1,0 +1,1160 @@
+{
+ "materials": [
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.32,
+    0.33,
+    0.36,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.3,
+   "name": "MR_AirlockInside",
+   "normalStrength": 1.0,
+   "smoothness": 0.4,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.94,
+    0.94,
+    0.92,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Cabinet",
+   "normalStrength": 1.0,
+   "smoothness": 0.6,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1.0
+   ],
+   "baseMap": "Textures/Shared/terrazzo_tiles_base_3bc15e.jpg",
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/terrazzo_tiles_mask_82c086.png",
+   "metallic": 0.0,
+   "name": "MR_Counter",
+   "normalMap": "Textures/Shared/terrazzo_tiles_normal_8f2791.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.7,
+   "tiling": [
+    1.2,
+    1.2
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.12,
+    0.12,
+    0.13,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.9,
+   "name": "MR_DarkMetal",
+   "normalStrength": 1.0,
+   "smoothness": 0.7,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.22,
+    0.23,
+    0.26,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.7,
+   "name": "MR_DoorFrame",
+   "normalStrength": 1.0,
+   "smoothness": 0.6,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.9,
+    0.9,
+    0.92,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.1,
+   "name": "MR_DoorPanel",
+   "normalStrength": 1.0,
+   "smoothness": 0.55,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.66,
+    0.6,
+    0.86,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/knitted_fleece_mask_e2f786.png",
+   "metallic": 0.0,
+   "name": "MR_Duvet",
+   "normalMap": "Textures/Shared/knitted_fleece_normal_7552fd.jpg",
+   "normalStrength": 1.4,
+   "smoothness": 0.05,
+   "tiling": [
+    1.2,
+    1.2
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.9,
+    0.86,
+    0.82,
+    1.0
+   ],
+   "baseMap": "Textures/Shared/herringbone_parquet_base_4e52e0.jpg",
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/herringbone_parquet_mask_57ce4e.png",
+   "metallic": 0.0,
+   "name": "MR_FloorParquet",
+   "normalMap": "Textures/Shared/herringbone_parquet_normal_785f83.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.4,
+   "tiling": [
+    0.45,
+    0.45
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.6,
+    0.7,
+    0.8,
+    0.18
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Glass",
+   "normalStrength": 1.0,
+   "smoothness": 0.97,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": true
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    0.4,
+    0.85,
+    1.0
+   ],
+   "doubleSided": false,
+   "emission": [
+    8.0,
+    2.8,
+    6.4
+   ],
+   "metallic": 0.0,
+   "name": "MR_GrowLight",
+   "normalStrength": 1.0,
+   "smoothness": 0.6,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.95,
+    0.95,
+    0.94,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_HelmetWhite",
+   "normalStrength": 1.0,
+   "smoothness": 0.65,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.03,
+    0.03,
+    0.035,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Hob",
+   "normalStrength": 1.0,
+   "smoothness": 0.92,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.3,
+    0.05,
+    0.02,
+    1.0
+   ],
+   "doubleSided": false,
+   "emission": [
+    1.5,
+    0.22499999999999998,
+    0.07500000000000001
+   ],
+   "metallic": 0.0,
+   "name": "MR_HobRing",
+   "normalStrength": 1.0,
+   "smoothness": 0.7,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.62,
+    0.52,
+    0.86,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Lavender",
+   "normalStrength": 1.0,
+   "smoothness": 0.6,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.2,
+    1,
+    0.5,
+    1.0
+   ],
+   "doubleSided": false,
+   "emission": [
+    0.8,
+    4,
+    2.0
+   ],
+   "metallic": 0.0,
+   "name": "MR_LedGreen",
+   "normalStrength": 1.0,
+   "smoothness": 0.7,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1.0,
+    0.86,
+    0.68,
+    1.0
+   ],
+   "doubleSided": false,
+   "emission": [
+    6.0,
+    4.800000000000001,
+    3.5999999999999996
+   ],
+   "metallic": 0.0,
+   "name": "MR_LedWarm",
+   "normalStrength": 1.0,
+   "smoothness": 0.6,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.3,
+    0.29,
+    0.34,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/wool_boucle_mask_8bcb96.png",
+   "metallic": 0.0,
+   "name": "MR_Mat",
+   "normalMap": "Textures/Shared/wool_boucle_normal_dfe309.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.05,
+   "tiling": [
+    2,
+    2
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.97,
+    0.96,
+    0.94,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/rough_linen_mask_11655a.png",
+   "metallic": 0.0,
+   "name": "MR_Pillow",
+   "normalMap": "Textures/Shared/rough_linen_normal_6ecc8c.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.05,
+   "tiling": [
+    2,
+    2
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.86,
+    0.86,
+    0.84,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/waffle_pique_cotton_mask_79cc78.png",
+   "metallic": 0.0,
+   "name": "MR_PodShellOuter",
+   "normalMap": "Textures/Shared/waffle_pique_cotton_normal_bc4a17.jpg",
+   "normalStrength": 1.2,
+   "smoothness": 0.25,
+   "tiling": [
+    1.5,
+    1.5
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.93,
+    0.93,
+    0.92,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/beige_wall_001_mask_a2d48e.png",
+   "metallic": 0.0,
+   "name": "MR_PodWallInner",
+   "normalMap": "Textures/Shared/beige_wall_001_normal_f60388.jpg",
+   "normalStrength": 0.35,
+   "smoothness": 0.2,
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.08,
+    0.08,
+    0.09,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_PosterFrame",
+   "normalStrength": 1.0,
+   "smoothness": 0.6,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1.0
+   ],
+   "baseMap": "Textures/Generated/poster_moonphases.png",
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_PosterMoon",
+   "normalStrength": 1.0,
+   "smoothness": 0.4,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.62,
+    0.6,
+    0.58,
+    1.0
+   ],
+   "baseMap": "Textures/Shared/moon_01_base_c0f371.jpg",
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/moon_01_mask_decad8.png",
+   "metallic": 0.0,
+   "name": "MR_Regolith",
+   "normalMap": "Textures/Shared/moon_01_normal_4f7c18.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.05,
+   "tiling": [
+    0.35,
+    0.35
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.78,
+    0.78,
+    0.76,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Rib",
+   "normalStrength": 1.0,
+   "smoothness": 0.5,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.86,
+    0.82,
+    0.76,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/wool_boucle_mask_8bcb96.png",
+   "metallic": 0.0,
+   "name": "MR_Rug",
+   "normalMap": "Textures/Shared/wool_boucle_normal_dfe309.jpg",
+   "normalStrength": 1.5,
+   "smoothness": 0.05,
+   "tiling": [
+    1.2,
+    1.2
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.55,
+    0.47,
+    0.72,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/wool_boucle_mask_8bcb96.png",
+   "metallic": 0.0,
+   "name": "MR_RugEdge",
+   "normalMap": "Textures/Shared/wool_boucle_normal_dfe309.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.1,
+   "tiling": [
+    1.2,
+    1.2
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.95,
+    0.94,
+    0.92,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/rough_linen_mask_11655a.png",
+   "metallic": 0.0,
+   "name": "MR_Sheets",
+   "normalMap": "Textures/Shared/rough_linen_normal_6ecc8c.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.05,
+   "tiling": [
+    1.5,
+    1.5
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.56,
+    0.64,
+    0.56,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/wool_boucle_mask_8bcb96.png",
+   "metallic": 0.0,
+   "name": "MR_SofaFabric",
+   "normalMap": "Textures/Shared/wool_boucle_normal_dfe309.jpg",
+   "normalStrength": 1.3,
+   "smoothness": 0.05,
+   "tiling": [
+    5,
+    5
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.05,
+    0.08,
+    0.2,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.6,
+   "name": "MR_Solar",
+   "normalStrength": 1.0,
+   "smoothness": 0.85,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.75,
+    0.75,
+    0.76,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 1.0,
+   "name": "MR_Steel",
+   "normalStrength": 1.0,
+   "smoothness": 0.75,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.95,
+    0.9,
+    0.8,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/knitted_fleece_mask_e2f786.png",
+   "metallic": 0.0,
+   "name": "MR_Throw",
+   "normalMap": "Textures/Shared/knitted_fleece_normal_7552fd.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.05,
+   "tiling": [
+    1.5,
+    1.5
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.9,
+    0.9,
+    0.88,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Trim",
+   "normalStrength": 1.0,
+   "smoothness": 0.5,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.75,
+    0.82,
+    0.9,
+    0.22
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Visor",
+   "normalStrength": 1.0,
+   "smoothness": 0.98,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": true
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.2,
+    0.21,
+    0.23,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.8,
+   "name": "MR_WindowFrame",
+   "normalStrength": 1.0,
+   "smoothness": 0.65,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1.0
+   ],
+   "baseMap": "Textures/Shared/ash_veneer_base_338ffd.jpg",
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/ash_veneer_mask_6b332e.png",
+   "metallic": 0.0,
+   "name": "MR_WoodLight",
+   "normalMap": "Textures/Shared/ash_veneer_normal_093829.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.45,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/alarm_clock_01_base_d9bfaf.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/alarm_clock_01_mask_f85435.png",
+   "metallic": 1.0,
+   "name": "PH_alarm_clock_01",
+   "normalMap": "Textures/Pod/alarm_clock_01_normal_ee2069.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    0.15
+   ],
+   "baseMap": "Textures/Pod/alarm_clock_01_base_d9bfaf.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/alarm_clock_01_mask_f85435.png",
+   "metallic": 1.0,
+   "name": "PH_alarm_clock_01_Glass",
+   "normalMap": "Textures/Pod/alarm_clock_01_normal_ee2069.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.95,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": true
+  },
+  {
+   "alphaClip": true,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/anthurium_botany_01_base_fde832.png",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/anthurium_botany_01_mask_1c503e.png",
+   "metallic": 0,
+   "name": "PH_anthurium_botany_01",
+   "normalMap": "Textures/Pod/anthurium_botany_01_normal_1a95d2.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": true,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/calathea_orbifolia_01_base_96a023.png",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/calathea_orbifolia_01_mask_b32603.png",
+   "metallic": 0,
+   "name": "PH_calathea_orbifolia_01",
+   "normalMap": "Textures/Pod/calathea_orbifolia_01_normal_8762d0.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/ceramic_vase_01_base_e93ebf.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/ceramic_vase_01_mask_fab833.png",
+   "metallic": 1.0,
+   "name": "PH_ceramic_vase_01",
+   "normalMap": "Textures/Pod/ceramic_vase_01_normal_15d276.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/metal_stool_02_base_0842f7.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/metal_stool_02_mask_272869.png",
+   "metallic": 1.0,
+   "name": "PH_metal_stool_02",
+   "normalMap": "Textures/Pod/metal_stool_02_normal_604c4c.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/mid_century_lounge_chair_base_d6c05a.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/mid_century_lounge_chair_mask_12b0a2.png",
+   "metallic": 1.0,
+   "name": "PH_mid_century_lounge_chair",
+   "normalMap": "Textures/Pod/mid_century_lounge_chair_normal_3f5196.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/modern_ceiling_lamp_01_base_8642fd.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/modern_ceiling_lamp_01_mask_7a9ff1.png",
+   "metallic": 1.0,
+   "name": "PH_modern_ceiling_globe",
+   "normalMap": "Textures/Pod/modern_ceiling_lamp_01_normal_38140a.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/modern_ceiling_lamp_01_base_8642fd.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/modern_ceiling_lamp_01_mask_7a9ff1.png",
+   "metallic": 1.0,
+   "name": "PH_modern_ceiling_lamp_01",
+   "normalMap": "Textures/Pod/modern_ceiling_lamp_01_normal_38140a.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/modern_ceiling_lamp_01_base_8642fd.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/modern_ceiling_lamp_01_mask_7a9ff1.png",
+   "metallic": 1.0,
+   "name": "PH_modern_ceiling_lamp_01_glass",
+   "normalMap": "Textures/Pod/modern_ceiling_lamp_01_normal_38140a.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/modern_coffee_table_01_base_bfdd88.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/modern_coffee_table_01_mask_ff7cb2.png",
+   "metallic": 0,
+   "name": "PH_modern_coffee_table_01",
+   "normalMap": "Textures/Pod/modern_coffee_table_01_normal_53a47f.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/potted_plant_04_base_94b8f8.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/potted_plant_04_mask_42d4a3.png",
+   "metallic": 0,
+   "name": "PH_potted_plant_04",
+   "normalMap": "Textures/Pod/potted_plant_04_normal_152657.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/side_table_01_base_c5a786.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/side_table_01_mask_727d7a.png",
+   "metallic": 1.0,
+   "name": "PH_side_table_01",
+   "normalMap": "Textures/Pod/side_table_01_normal_ea3019.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/standing_picture_frame_01_base_3f718c.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/standing_picture_frame_01_mask_566468.png",
+   "metallic": 1.0,
+   "name": "PH_standing_picture_frame_01",
+   "normalMap": "Textures/Pod/standing_picture_frame_01_normal_2fc2bc.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/standing_picture_frame_01_artwork_base_0e7ee2.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/standing_picture_frame_01_artwork_mask_9cfa89.png",
+   "metallic": 0,
+   "name": "PH_standing_picture_frame_01_artwork",
+   "normalMap": "Textures/Pod/standing_picture_frame_01_artwork_normal_14eefc.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    0.15
+   ],
+   "baseMap": "Textures/Pod/standing_picture_frame_01_base_3f718c.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/standing_picture_frame_01_mask_566468.png",
+   "metallic": 1.0,
+   "name": "PH_standing_picture_frame_01_glass",
+   "normalMap": "Textures/Pod/standing_picture_frame_01_normal_2fc2bc.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.95,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": true
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/throw_pillows_01_base_788f91.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/throw_pillows_01_mask_550fac.png",
+   "metallic": 0,
+   "name": "PH_throw_pillows_01",
+   "normalMap": "Textures/Pod/throw_pillows_01_normal_c545aa.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/wall_clock_base_498f1a.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/wall_clock_mask_202e3a.png",
+   "metallic": 1.0,
+   "name": "PH_wall_clock",
+   "normalMap": "Textures/Pod/wall_clock_normal_954917.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    0.15
+   ],
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/wall_clock_glass_mask_bace02.png",
+   "metallic": 0,
+   "name": "PH_wall_clock_glass",
+   "normalStrength": 1.0,
+   "smoothness": 0.95,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": true
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Pod/wooden_display_shelves_01_base_f4a85c.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Pod/wooden_display_shelves_01_mask_bc1352.png",
+   "metallic": 1.0,
+   "name": "PH_wooden_display_shelves_01",
+   "normalMap": "Textures/Pod/wooden_display_shelves_01_normal_80783b.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "PH_moon_rock_01": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "doubleSided": true,
+  "metallic": 0,
+  "normalStrength": 1.0,
+  "roughness": 1.0,
+  "source": {
+   "arm": "$SOURCES/ph/models/moon_rock_01/textures/moon_rock_01_arm_1k.jpg",
+   "diff": "$SOURCES/ph/models/moon_rock_01/textures/moon_rock_01_diff_1k.jpg",
+   "nor": "$SOURCES/ph/models/moon_rock_01/textures/moon_rock_01_nor_gl_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "PH_moon_rock_02": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "doubleSided": true,
+  "metallic": 0,
+  "normalStrength": 1.0,
+  "roughness": 1.0,
+  "source": {
+   "arm": "$SOURCES/ph/models/moon_rock_02/textures/moon_rock_02_arm_1k.jpg",
+   "diff": "$SOURCES/ph/models/moon_rock_02/textures/moon_rock_02_diff_1k.jpg",
+   "nor": "$SOURCES/ph/models/moon_rock_02/textures/moon_rock_02_nor_gl_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "PH_moon_rock_03": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "doubleSided": true,
+  "metallic": 0,
+  "normalStrength": 1.0,
+  "roughness": 1.0,
+  "source": {
+   "arm": "$SOURCES/ph/models/moon_rock_03/textures/moon_rock_03_arm_1k.jpg",
+   "diff": "$SOURCES/ph/models/moon_rock_03/textures/moon_rock_03_diff_1k.jpg",
+   "nor": "$SOURCES/ph/models/moon_rock_03/textures/moon_rock_03_nor_gl_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "PH_moon_rock_04": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "doubleSided": true,
+  "metallic": 0,
+  "normalStrength": 1.0,
+  "roughness": 1.0,
+  "source": {
+   "arm": "$SOURCES/ph/models/moon_rock_04/textures/moon_rock_04_arm_1k.jpg",
+   "diff": "$SOURCES/ph/models/moon_rock_04/textures/moon_rock_04_diff_1k.jpg",
+   "nor": "$SOURCES/ph/models/moon_rock_04/textures/moon_rock_04_nor_gl_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "PH_moon_rock_05": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "doubleSided": true,
+  "metallic": 0,
+  "normalStrength": 1.0,
+  "roughness": 1.0,
+  "source": {
+   "arm": "$SOURCES/ph/models/moon_rock_05/textures/moon_rock_05_arm_1k.jpg",
+   "diff": "$SOURCES/ph/models/moon_rock_05/textures/moon_rock_05_diff_1k.jpg",
+   "nor": "$SOURCES/ph/models/moon_rock_05/textures/moon_rock_05_nor_gl_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "PH_moon_rock_06": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "doubleSided": true,
+  "metallic": 0,
+  "normalStrength": 1.0,
+  "roughness": 1.0,
+  "source": {
+   "arm": "$SOURCES/ph/models/moon_rock_06/textures/moon_rock_06_arm_1k.jpg",
+   "diff": "$SOURCES/ph/models/moon_rock_06/textures/moon_rock_06_diff_1k.jpg",
+   "nor": "$SOURCES/ph/models/moon_rock_06/textures/moon_rock_06_nor_gl_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "PH_moon_rock_07": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "doubleSided": true,
+  "metallic": 0,
+  "normalStrength": 1.0,
+  "roughness": 1.0,
+  "source": {
+   "arm": "$SOURCES/ph/models/moon_rock_07/textures/moon_rock_07_arm_1k.jpg",
+   "diff": "$SOURCES/ph/models/moon_rock_07/textures/moon_rock_07_diff_1k.jpg",
+   "nor": "$SOURCES/ph/models/moon_rock_07/textures/moon_rock_07_nor_gl_1k.jpg"
+  },
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ }
+}

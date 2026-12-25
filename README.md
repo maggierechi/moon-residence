@@ -1,5 +1,7 @@
 # Moon Residence
 
+> **New: the Unity version** lives in [`MoonResidenceUnity/`](MoonResidenceUnity/README.md), with realistic 3D, an inside-the-pod camera and smooth rover driving. Its models are made by the scripts in [`art-src/`](art-src/README.md). See [`PLAN.md`](PLAN.md) for where the project is heading. The Kotlin Multiplatform prototype described below stays here for reference.
+
 A first playable prototype of Moon Residence: your home on the Moon.
 
 1. **The Moon.** The app opens on a 3D Moon, with its seas in roughly the right places. Spin it with your finger, then tap it (or **Go home**) to fly down to your pod in the Sea of Tranquility.

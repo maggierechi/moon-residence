@@ -1,0 +1,158 @@
+{
+ "materials": [
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Rocks/moon_rock_01_base_b354ef.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Rocks/moon_rock_01_mask_8adc1e.png",
+   "metallic": 0,
+   "name": "PH_moon_rock_01",
+   "normalMap": "Textures/Rocks/moon_rock_01_normal_83f141.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Rocks/moon_rock_02_base_3c8759.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Rocks/moon_rock_02_mask_b0baf4.png",
+   "metallic": 0,
+   "name": "PH_moon_rock_02",
+   "normalMap": "Textures/Rocks/moon_rock_02_normal_de94a2.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Rocks/moon_rock_03_base_8ae8c9.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Rocks/moon_rock_03_mask_fec60b.png",
+   "metallic": 0,
+   "name": "PH_moon_rock_03",
+   "normalMap": "Textures/Rocks/moon_rock_03_normal_b16650.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Rocks/moon_rock_04_base_45aefe.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Rocks/moon_rock_04_mask_e6413f.png",
+   "metallic": 0,
+   "name": "PH_moon_rock_04",
+   "normalMap": "Textures/Rocks/moon_rock_04_normal_10b4be.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Rocks/moon_rock_05_base_b156b7.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Rocks/moon_rock_05_mask_513e2d.png",
+   "metallic": 0,
+   "name": "PH_moon_rock_05",
+   "normalMap": "Textures/Rocks/moon_rock_05_normal_f08dad.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Rocks/moon_rock_06_base_cda2fe.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Rocks/moon_rock_06_mask_4518f5.png",
+   "metallic": 0,
+   "name": "PH_moon_rock_06",
+   "normalMap": "Textures/Rocks/moon_rock_06_normal_c32e1b.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "Textures/Rocks/moon_rock_07_base_06f026.jpg",
+   "doubleSided": true,
+   "maskMap": "Textures/Rocks/moon_rock_07_mask_7a8eff.png",
+   "metallic": 0,
+   "name": "PH_moon_rock_07",
+   "normalMap": "Textures/Rocks/moon_rock_07_normal_a4980c.jpg",
+   "normalStrength": 1.0,
+   "smoothness": 0.0,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "materials": [
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.95,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_EyeWhite",
+   "normalStrength": 1.0,
+   "smoothness": 0.8,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.62,
+    0.45,
+    0.26,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_GirlBrow",
+   "normalStrength": 1.0,
+   "smoothness": 0.4,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.97,
+    0.66,
+    0.62,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_GirlCheek",
+   "normalStrength": 1.0,
+   "smoothness": 0.4,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.95,
+    0.73,
+    0.36,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_GirlHair",
+   "normalStrength": 1.0,
+   "smoothness": 0.58,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.82,
+    0.58,
+    0.27,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_GirlHairShade",
+   "normalStrength": 1.0,
+   "smoothness": 0.55,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.96,
+    0.78,
+    0.68,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_GirlSkin",
+   "normalStrength": 1.0,
+   "smoothness": 0.45,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1.0
+   ],
+   "doubleSided": false,
+   "emission": [
+    2,
+    2,
+    2
+   ],
+   "metallic": 0.0,
+   "name": "MR_Glint",
+   "normalStrength": 1.0,
+   "smoothness": 0.9,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.95,
+    0.95,
+    0.94,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_HelmetWhite",
+   "normalStrength": 1.0,
+   "smoothness": 0.65,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.22,
+    0.5,
+    0.72,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Iris",
+   "normalStrength": 1.0,
+   "smoothness": 0.85,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.08,
+    0.06,
+    0.05,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Lash",
+   "normalStrength": 1.0,
+   "smoothness": 0.4,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.62,
+    0.52,
+    0.86,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Lavender",
+   "normalStrength": 1.0,
+   "smoothness": 0.6,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.86,
+    0.47,
+    0.48,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Lips",
+   "normalStrength": 1.0,
+   "smoothness": 0.6,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.01,
+    0.01,
+    0.015,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Pupil",
+   "normalStrength": 1.0,
+   "smoothness": 0.9,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.12,
+    0.12,
+    0.13,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Sole",
+   "normalStrength": 1.0,
+   "smoothness": 0.2,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.75,
+    0.75,
+    0.76,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 1.0,
+   "name": "MR_Steel",
+   "normalStrength": 1.0,
+   "smoothness": 0.75,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.45,
+    0.46,
+    0.5,
+    1.0
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_SuitGrey",
+   "normalStrength": 1.0,
+   "smoothness": 0.4,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.93,
+    0.93,
+    0.92,
+    1.0
+   ],
+   "doubleSided": false,
+   "maskMap": "Textures/Shared/waffle_pique_cotton_mask_79cc78.png",
+   "metallic": 0.0,
+   "name": "MR_SuitWhite",
+   "normalMap": "Textures/Shared/waffle_pique_cotton_normal_bc4a17.jpg",
+   "normalStrength": 0.6,
+   "smoothness": 0.4,
+   "tiling": [
+    3,
+    3
+   ],
+   "transparent": false
+  },
+  {
+   "alphaClip": false,
+   "baseColor": [
+    0.75,
+    0.82,
+    0.9,
+    0.22
+   ],
+   "doubleSided": false,
+   "metallic": 0.0,
+   "name": "MR_Visor",
+   "normalStrength": 1.0,
+   "smoothness": 0.98,
+   "tiling": [
+    1,
+    1
+   ],
+   "transparent": true
+  }
+ ]
+}
