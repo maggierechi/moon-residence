@@ -1,6 +1,7 @@
 # Builds the iPhone version of the Unity app in the cloud, so the Mac only needs Xcode.
 # Result: an artifact "MoonResidence-iOS-Xcode" holding the Xcode project (Unity-iPhone.xcodeproj).
-# Needs one repository secret: UNITY_LICENSE, the contents of a Unity licence file (Unity_lic.ulf).
+# Needs one repository secret: UNITY_LICENSE, the contents of a Unity licence file: an old-style
+# Unity_lic.ulf, or the newer UnityEntitlementLicense.xml (on a Mac: ~/Library/Unity/licenses/).
 name: Unity iPhone build
 
 on:
@@ -60,9 +61,15 @@ jobs:
           docker run --rm \
             -v "$GITHUB_WORKSPACE:/work" -v "$RUNNER_TEMP/lic:/lic:ro" -w /work \
             "$UNITY_IMAGE" bash -c '
-              mkdir -p /root/.local/share/unity3d/Unity
+              # The secret holds either an old-style Unity_lic.ulf or a newer UnityEntitlementLicense.xml.
+              mkdir -p /root/.local/share/unity3d/Unity /root/.config/unity3d/Unity/licenses
               cp /lic/Unity_lic.ulf /root/.local/share/unity3d/Unity/Unity_lic.ulf
-              unity-editor -batchmode -nographics -quit -manualLicenseFile /lic/Unity_lic.ulf -logFile /work/unity-activate.log || true
+              cp /lic/Unity_lic.ulf /root/.config/unity3d/Unity/licenses/UnityEntitlementLicense.xml
+              if grep -q "License id=\"Terms\"" /lic/Unity_lic.ulf; then
+                unity-editor -batchmode -nographics -quit -manualLicenseFile /lic/Unity_lic.ulf -logFile /work/unity-activate.log || true
+              else
+                echo "Licence: entitlement file ($(wc -c < /lic/Unity_lic.ulf) bytes)" > /work/unity-activate.log
+              fi
               unity-editor -batchmode -nographics -quit \
                 -projectPath /work/'"$PROJECT"' -buildTarget iOS \
                 -executeMethod MoonResidence.EditorTools.MoonBuild.BatchIOS \
