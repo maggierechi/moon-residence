@@ -70,6 +70,11 @@ jobs:
               else
                 echo "Licence: entitlement file ($(wc -c < /lic/Unity_lic.ulf) bytes)" > /work/unity-activate.log
               fi
+              # Set the project up in its own launch, so the build never starts while assets are still importing.
+              unity-editor -batchmode -nographics -quit \
+                -projectPath /work/'"$PROJECT"' -buildTarget iOS \
+                -executeMethod MoonResidence.EditorTools.MoonSetup.Batch \
+                -logFile /work/unity-setup.log || exit 1
               unity-editor -batchmode -nographics -quit \
                 -projectPath /work/'"$PROJECT"' -buildTarget iOS \
                 -executeMethod MoonResidence.EditorTools.MoonBuild.BatchIOS \
@@ -81,11 +86,12 @@ jobs:
         if: always()
         run: |
           sudo chown -R "$(id -u):$(id -g)" "$GITHUB_WORKSPACE"
-          pattern='error CS[0-9]+|Moon Residence:|Scripts have compiler errors|Error building Player|BuildFailedException|Exception:|NullReference|[Ll]icen[cs]e.*([Ff]ail|[Ee]rror|[Ii]nvalid|[Nn]o valid)|Build (succeeded|failed)|executeMethod'
+          pattern='[Ee]rror|[Ff]ailed|Exception|Moon Residence:|[Ll]icen[cs]e.*([Ii]nvalid|[Nn]o valid)|Cannot build|executeMethod'
+          noise='Unable to listen on|debugger-agent|0 errors|errors: 0|Curl error 42|PackageManager.*Failed to fetch|LogAssemblyErrors'
           lines=""
-          for f in unity-activate.log unity-build.log; do
+          for f in unity-activate.log unity-setup.log unity-build.log; do
             [ -f "$f" ] || { lines+="$f: (no log written)"$'\n'; continue; }
-            lines+="$(grep -E "$pattern" "$f" | awk '!seen[$0]++' | head -n 80 | sed "s|^|$f: |")"$'\n'
+            lines+="$(grep -E "$pattern" "$f" | grep -Ev "$noise" | awk '!seen[$0]++' | head -n 120 | cut -c1-400 | sed "s|^|$f: |")"$'\n'
             lines+="$f (last lines):"$'\n'"$(tail -n 15 "$f")"$'\n'
           done
           { echo '```'; printf '%s' "$lines"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
@@ -109,6 +115,7 @@ jobs:
           name: unity-logs
           path: |
             unity-activate.log
+            unity-setup.log
             unity-build.log
           if-no-files-found: ignore
           retention-days: 14

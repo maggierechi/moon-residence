@@ -57,6 +57,11 @@ namespace MoonResidence.EditorTools
             });
             var s = report.summary;
             Debug.Log($"Moon Residence: iOS build {s.result} in {s.totalTime.TotalMinutes:0.0} min, {s.totalErrors} errors -> {Path.GetFullPath(IOSPath)}");
+            if (s.result != BuildResult.Succeeded)
+                foreach (var step in report.steps)
+                    foreach (var m in step.messages)
+                        if (m.type == LogType.Error || m.type == LogType.Exception)
+                            Debug.Log($"Moon Residence: build error in '{step.name}': {m.content}");
             return s.result == BuildResult.Succeeded;
         }
     }
