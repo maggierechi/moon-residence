@@ -35,6 +35,14 @@ A chill home on the Moon, built around community and learning. You live in your 
 9. **Moon cinema** (NASA public-domain videos) and a **bowling alley**.
 10. **Arcade.** An original retro shoot-'em-up mini game with our own designs.
 
+## Ideas to keep (not planned yet)
+
+- **Live from the International Space Station.** Show the ISS as a small model circling Earth on the Globe screen. Tap it to watch live video from the station.
+  - **Where it is:** free position APIs, such as Open Notify's `iss-now` and wheretheiss.at, give its current position, so it can be drawn in the right place above Earth.
+  - **Live video:** NASA streams live views from the ISS on YouTube and NASA+. YouTube live video IDs change over time, so the link should come from a small config file we can update without an app release.
+  - **Playing it:** Unity's video player can't play YouTube. Options are opening the stream in the YouTube app or browser (simplest), an in-app web view, or a direct video stream if NASA provides one.
+  - **Fallback:** recorded NASA footage when the station is out of contact or the stream is down. Check NASA's media guidelines before shipping.
+
 ## Principles
 
 - **Free, original art only.** Everything is either made by us in code or in Blender, or comes from CC0 and public-domain sources (Poly Haven, NASA). Every source is listed in `art-src/`.
