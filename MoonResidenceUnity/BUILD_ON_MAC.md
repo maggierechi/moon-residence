@@ -48,3 +48,9 @@ The person you're helping doesn't know Unity. Do as much as you can yourself, an
    - **Trust This Computer**;
    - **Developer Mode** (Settings → Privacy & Security);
    - trusting the developer (Settings → General → VPN & Device Management).
+
+## No room for Unity on the Mac: build in the cloud
+
+The workflow `.github/workflows/unity-ios.yml` runs Unity on GitHub's computers on every push to `claude/unity-prototype` that touches `MoonResidenceUnity/`. It needs the repository secret `UNITY_LICENSE`: the contents of the Unity licence file (on a Mac with Unity Hub signed in: `~/Library/Unity/licenses/UnityEntitlementLicense.xml`, or the older `/Library/Application Support/Unity/Unity_lic.ulf`).
+
+When the run succeeds, download the artifact **MoonResidence-iOS-Xcode** from the run's page, unzip it, open `Unity-iPhone.xcodeproj` in Xcode, and continue with step 3 above (Team, iPhone, Run). If it fails, the run's "Unity log" annotation and the `unity-logs` artifact show Unity's errors.
