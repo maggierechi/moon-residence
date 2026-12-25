@@ -1,6 +1,7 @@
 # Builds the iPhone version of the Unity app in the cloud, so the Mac only needs Xcode.
 # Result: an artifact "MoonResidence-iOS-Xcode" holding the Xcode project (Unity-iPhone.xcodeproj).
-# Needs one repository secret: UNITY_LICENSE, the contents of a Unity licence file: an old-style
+# Needs the repository secrets UNITY_EMAIL and UNITY_PASSWORD (a Unity account; headless builds sign in).
+# Optional: UNITY_LICENSE, the contents of a Unity licence file: an old-style
 # Unity_lic.ulf, or the newer UnityEntitlementLicense.xml (on a Mac: ~/Library/Unity/licenses/).
 name: Unity iPhone build
 
@@ -27,9 +28,11 @@ jobs:
       - name: Check the Unity licence is set
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
         run: |
-          if [ -z "$UNITY_LICENSE" ]; then
-            echo "::error title=Unity licence missing::Add the repository secret UNITY_LICENSE (Settings > Secrets and variables > Actions), then re-run this job."
+          if [ -z "$UNITY_EMAIL" ] || [ -z "$UNITY_PASSWORD" ]; then
+            echo "::error title=Unity account missing::Building needs a signed-in Unity account. Add the repository secrets UNITY_EMAIL and UNITY_PASSWORD (Settings > Secrets and variables > Actions), then re-run this job."
             exit 1
           fi
 
@@ -55,27 +58,34 @@ jobs:
         id: build
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
         run: |
           mkdir -p "$RUNNER_TEMP/lic"
           printf '%s' "$UNITY_LICENSE" > "$RUNNER_TEMP/lic/Unity_lic.ulf"
           docker run --rm \
             -v "$GITHUB_WORKSPACE:/work" -v "$RUNNER_TEMP/lic:/lic:ro" -w /work \
+            -e UNITY_EMAIL -e UNITY_PASSWORD \
             "$UNITY_IMAGE" bash -c '
-              # The secret holds either an old-style Unity_lic.ulf or a newer UnityEntitlementLicense.xml.
-              mkdir -p /root/.local/share/unity3d/Unity /root/.config/unity3d/Unity/licenses
-              cp /lic/Unity_lic.ulf /root/.local/share/unity3d/Unity/Unity_lic.ulf
-              cp /lic/Unity_lic.ulf /root/.config/unity3d/Unity/licenses/UnityEntitlementLicense.xml
-              if grep -q "License id=\"Terms\"" /lic/Unity_lic.ulf; then
+              # UNITY_LICENSE (optional) holds an old-style Unity_lic.ulf or a newer UnityEntitlementLicense.xml.
+              mkdir -p /root/.local/share/unity3d/Unity /root/.config/unity3d/Unity/licenses /root/.cache/unity3d
+              if [ -s /lic/Unity_lic.ulf ]; then
+                cp /lic/Unity_lic.ulf /root/.local/share/unity3d/Unity/Unity_lic.ulf
+                cp /lic/Unity_lic.ulf /root/.config/unity3d/Unity/licenses/UnityEntitlementLicense.xml
+              fi
+              # Headless builds need the Unity account signed in; the editor gets its licence from it.
+              signin=(-username "$UNITY_EMAIL" -password "$UNITY_PASSWORD")
+              if grep -q "License id=\"Terms\"" /lic/Unity_lic.ulf 2>/dev/null; then
                 unity-editor -batchmode -nographics -quit -manualLicenseFile /lic/Unity_lic.ulf -logFile /work/unity-activate.log || true
               else
-                echo "Licence: entitlement file ($(wc -c < /lic/Unity_lic.ulf) bytes)" > /work/unity-activate.log
+                echo "Licence: signing in with the Unity account" > /work/unity-activate.log
               fi
               # Set the project up in its own launch, so the build never starts while assets are still importing.
-              unity-editor -batchmode -nographics -quit \
+              unity-editor -batchmode -nographics -quit "${signin[@]}" \
                 -projectPath /work/'"$PROJECT"' -buildTarget iOS \
                 -executeMethod MoonResidence.EditorTools.MoonSetup.Batch \
                 -logFile /work/unity-setup.log || exit 1
-              unity-editor -batchmode -nographics -quit \
+              unity-editor -batchmode -nographics -quit "${signin[@]}" \
                 -projectPath /work/'"$PROJECT"' -buildTarget iOS \
                 -executeMethod MoonResidence.EditorTools.MoonBuild.BatchIOS \
                 -logFile /work/unity-build.log
@@ -87,7 +97,7 @@ jobs:
         run: |
           sudo chown -R "$(id -u):$(id -g)" "$GITHUB_WORKSPACE"
           pattern='[Ee]rror|[Ff]ailed|Exception|Moon Residence:|[Ll]icen[cs]e.*([Ii]nvalid|[Nn]o valid)|Cannot build|executeMethod'
-          noise='Unable to listen on|debugger-agent|0 errors|errors: 0|Curl error 42|PackageManager.*Failed to fetch|LogAssemblyErrors'
+          noise='Start importing|Unable to listen on|debugger-agent|0 errors|errors: 0|Curl error 42|PackageManager.*Failed to fetch|LogAssemblyErrors'
           lines=""
           for f in unity-activate.log unity-setup.log unity-build.log; do
             [ -f "$f" ] || { lines+="$f: (no log written)"$'\n'; continue; }
