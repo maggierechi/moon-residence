@@ -38,6 +38,7 @@ NASA = {
     "ldem_4_uint.tif": SVS + "a004700/a004720/ldem_4_uint.tif",
     "starmap_2020_4k.exr": SVS + "a004800/a004851/starmap_2020_4k.exr",            # Deep Star Maps 2020 (SVS 4851)
     "bluemarble-2048.png": SVS + "a002900/a002915/bluemarble-2048.png",            # Blue Marble (SVS 2915)
+    "earth_clouds_8k.jpg": SVS + "a003600/a003615/flat_earth_Largest_still.0330.jpg",  # Blue Marble with clouds (SVS 3615), seen from the ISS
 }
 
 

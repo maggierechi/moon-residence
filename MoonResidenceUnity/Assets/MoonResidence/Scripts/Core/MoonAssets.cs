@@ -12,6 +12,7 @@ namespace MoonResidence
         public GameObject girl;
         public GameObject apolloSite;
         public GameObject rocks;
+        public GameObject iss;
 
         [Header("Materials")]
         public Material terrain;
@@ -20,6 +21,9 @@ namespace MoonResidence
         public Material earth;
         public Material marker;
         public Material dust;
+        public Material earthOrbit;     // Earth up close, for the ISS
+        public Material starSphere;     // the stars on a sphere seen from inside (it can turn any way, unlike a skybox)
+        public Material atmosphere;     // the glow along Earth's edge
 
         static MoonAssets cached;
 

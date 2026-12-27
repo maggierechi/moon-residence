@@ -1,0 +1,6 @@
+{
+ "_note": "Read by the app (IssLive.cs) to open live video from the ISS. YouTube live IDs change: update 'url' here, no app release needed. 'fallback' is used if 'url' is empty.",
+ "url": "https://www.youtube.com/watch?v=SShrBysrn5s",
+ "title": "Live Video from the International Space Station (Official NASA Stream)",
+ "fallback": "https://www.nasa.gov/live/"
+}

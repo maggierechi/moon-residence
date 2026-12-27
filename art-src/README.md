@@ -13,7 +13,7 @@ python3 art-src/gen_textures.py
 ```
 
 ```bash
-for a in pod rover girl site extras; do MR_SOURCES=art-src/downloads blender -b --factory-startup -P art-src/blender/$a.py; done
+for a in pod rover girl site iss extras; do MR_SOURCES=art-src/downloads blender -b --factory-startup -P art-src/blender/$a.py; done
 ```
 
 ```bash
@@ -28,7 +28,8 @@ python3 art-src/build_textures.py
 | `blender/rover.py` | `Rover.fbx`: a rover inspired by the Apollo Lunar Roving Vehicle, with steering pivots and wheels |
 | `blender/girl.py` | `Girl.fbx`: the rigged resident with the Idle, Walk, Sit, Drive, Grab, PutOnHelmet and Wave animations |
 | `blender/site.py` | `ApolloSite.fbx`: Tranquility Base (Eagle's descent stage, plaque, flag, experiments, footprints, rope) |
-| `blender/extras.py` | `Rocks.fbx` (simplified scans) and the star, Moon and Earth textures |
+| `blender/iss.py` | `ISS.fbx`: the International Space Station (truss, modules, Cupola, docked Soyuz and Progress), with solar arrays on pivots that turn to the Sun, and empties for the girl, the Cupola and the views |
+| `blender/extras.py` | `Rocks.fbx` (simplified scans) and the star, Moon and Earth textures (`earth_4k.jpg` is NASA's Blue Marble with clouds, public domain, from NASA SVS 3615) |
 | `build_textures.py` | Resizes the textures and packs the URP mask maps, then writes the `*.unity.json` material lists that Unity's setup reads |
 
 Add `-- --render <folder>` after a Blender script to also render preview images.

@@ -4,6 +4,7 @@
   Generated/stars_4k.jpg   NASA SVS Deep Star Maps 2020 (public domain), tone-mapped for a skybox
   Generated/moon_color_4k.jpg   NASA LRO LROC colour mosaic (CGI Moon Kit, public domain)
   Generated/earth_2k.jpg        NASA Blue Marble (public domain)
+  Generated/earth_4k.jpg        NASA Blue Marble with clouds, SVS 3615 (public domain)
 """
 import sys, os, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -51,6 +52,9 @@ def globe_maps():
     src = os.path.join(NASA, "bluemarble-2048.png")
     if os.path.exists(src):
         Image.open(src).convert("RGB").save(os.path.join(GENERATED, "earth_2k.jpg"), quality=90)
+    src = os.path.join(NASA, "earth_clouds_8k.jpg")
+    if os.path.exists(src):                  # the Orbit scene sees Earth up close
+        Image.open(src).convert("RGB").resize((4096, 2048), Image.LANCZOS).save(os.path.join(GENERATED, "earth_4k.jpg"), quality=88)
     print("globe maps written")
 
 

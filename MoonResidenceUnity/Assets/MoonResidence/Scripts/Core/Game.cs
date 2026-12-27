@@ -5,16 +5,17 @@ using UnityEngine.UIElements;
 
 namespace MoonResidence
 {
-    public enum Stage { Globe, Pod, Drive, Museum }
+    public enum Stage { Globe, Pod, Drive, Museum, Orbit }
 
     /// <summary>
     /// Lives for the whole session (created before the first scene loads): owns the HUD, the input,
-    /// and moving between the two scenes, Globe (the Moon from space) and World (pod, surface, Apollo 11).
+    /// and moving between the scenes: Globe (the Moon from space), World (pod, surface, Apollo 11) and Orbit (the ISS).
     /// </summary>
     public class Game : MonoBehaviour
     {
         public const string GlobeScene = "Globe";
         public const string WorldScene = "World";
+        public const string OrbitScene = "Orbit";
 
         public static Game I { get; private set; }
         public Hud Hud { get; private set; }
@@ -47,7 +48,8 @@ namespace MoonResidence
             I.Touch = go.AddComponent<TouchInput>();
             I.Hud = go.AddComponent<Hud>();
             go.SetActive(true);
-            I.Stage = SceneManager.GetActiveScene().name == WorldScene ? Stage.Pod : Stage.Globe;
+            var active = SceneManager.GetActiveScene().name;
+            I.Stage = active == WorldScene ? Stage.Pod : active == OrbitScene ? Stage.Orbit : Stage.Globe;
         }
 
         void Start()
@@ -66,7 +68,7 @@ namespace MoonResidence
             switching = true;
             yield return Hud.Fade(1f, 0.45f);
             Stage = to;
-            string scene = to == Stage.Globe ? GlobeScene : WorldScene;
+            string scene = to == Stage.Globe ? GlobeScene : to == Stage.Orbit ? OrbitScene : WorldScene;
             if (SceneManager.GetActiveScene().name != scene)
             {
                 Hud.ClearAll();

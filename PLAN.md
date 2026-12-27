@@ -16,6 +16,7 @@ A chill home on the Moon, built around community and learning. You live in your 
 | Terrain: craters, boulders, horizon; flattened pads at home and at the site | done |
 | Rover: four-wheel steering, soft suspension, low gravity, dust, autopilot | done |
 | Tranquility Base museum: 8 exhibits with texts, markers, walking along the rope | done |
+| ISS visit: the station at its live position above Earth, the girl on a spacewalk, ride-along and "from space" views, solar arrays tracking the Sun, orbital night, "Watch live" opens NASA's stream | done; compile-checked, not yet run in the Unity editor |
 | One-click Unity setup (URP, materials, scenes, iOS/Android settings) | done; compile-checked, not yet run in the Unity editor |
 | First run on your iPhone | next: needs the Mac (see `MoonResidenceUnity/README.md`) |
 
@@ -37,11 +38,11 @@ A chill home on the Moon, built around community and learning. You live in your 
 
 ## Ideas to keep (not planned yet)
 
-- **Live from the International Space Station.** Show the ISS as a small model circling Earth on the Globe screen. Tap it to watch live video from the station.
-  - **Where it is:** free position APIs, such as Open Notify's `iss-now` and wheretheiss.at, give its current position, so it can be drawn in the right place above Earth.
-  - **Live video:** NASA streams live views from the ISS on YouTube and NASA+. YouTube live video IDs change over time, so the link should come from a small config file we can update without an app release.
-  - **Playing it:** Unity's video player can't play YouTube. Options are opening the stream in the YouTube app or browser (simplest), an in-app web view, or a direct video stream if NASA provides one.
-  - **Fallback:** recorded NASA footage when the station is out of contact or the stream is down. Check NASA's media guidelines before shipping.
+- **ISS, next steps.** The visit is built (see above). Still open:
+  - an in-app web view for the live video (now it opens in the YouTube app or the browser, because Unity's video player can't play YouTube);
+  - recorded NASA footage when the stream is down; check NASA's media guidelines before shipping;
+  - a small ISS circling Earth on the Globe screen.
+  - The live link is in `MoonResidenceUnity/Config/iss_live.json`: update it there when NASA's YouTube live ID changes; the app reads it at launch.
 
 ## Principles
 

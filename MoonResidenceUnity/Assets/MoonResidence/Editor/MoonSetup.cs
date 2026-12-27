@@ -476,6 +476,7 @@ namespace MoonResidence.EditorTools
             a.girl = AssetDatabase.LoadAssetAtPath<GameObject>(Models + "/Girl.fbx");
             a.apolloSite = AssetDatabase.LoadAssetAtPath<GameObject>(Models + "/ApolloSite.fbx");
             a.rocks = AssetDatabase.LoadAssetAtPath<GameObject>(Models + "/Rocks.fbx");
+            a.iss = AssetDatabase.LoadAssetAtPath<GameObject>(Models + "/ISS.fbx");
 
             // the ground: the pod's regolith, plus large light and dark patches so the tiling never shows
             made.TryGetValue("Pod/MR_Regolith", out var regolith);
@@ -521,6 +522,36 @@ namespace MoonResidence.EditorTools
                 m.SetTexture("_EmissionMap", tex);
                 m.SetColor("_EmissionColor", new Color(0.06f, 0.07f, 0.09f));
                 m.globalIlluminationFlags = MaterialGlobalIlluminationFlags.RealtimeEmissive;
+                Keywords(m);
+            });
+
+            // the Orbit scene (ISS): Earth up close, stars on a turning sphere, and the glow of the atmosphere
+            a.earthOrbit = MakeMat("EarthOrbit", Lit, m =>
+            {
+                var tex = AssetDatabase.LoadAssetAtPath<Texture2D>(Generated + "/earth_4k.jpg");
+                m.SetTexture("_BaseMap", tex);
+                m.SetColor("_BaseColor", new Color(1.08f, 1.08f, 1.1f));
+                m.SetFloat("_Smoothness", 0.35f);
+                m.SetFloat("_Metallic", 0f);
+                m.SetTexture("_EmissionMap", tex);
+                m.SetColor("_EmissionColor", new Color(0.012f, 0.014f, 0.02f));   // a faint night side
+                m.globalIlluminationFlags = MaterialGlobalIlluminationFlags.RealtimeEmissive;
+                Keywords(m);
+            });
+
+            a.starSphere = MakeMat("StarSphere", Shader.Find("Universal Render Pipeline/Unlit"), m =>
+            {
+                m.SetTexture("_BaseMap", AssetDatabase.LoadAssetAtPath<Texture2D>(Generated + "/stars_4k.jpg"));
+                m.SetColor("_BaseColor", new Color(0.75f, 0.75f, 0.75f));
+                m.SetFloat("_Cull", 1f);                                   // seen from inside: cull the front faces
+                Keywords(m);
+            });
+
+            a.atmosphere = MakeMat("Atmosphere", Shader.Find("Universal Render Pipeline/Particles/Unlit"), m =>
+            {
+                m.SetColor("_BaseColor", new Color(1.4f, 1.4f, 1.6f, 1f));  // the ring's vertex colours do the rest
+                m.SetFloat("_Surface", 1f);
+                m.SetFloat("_Blend", 2f);                                  // additive
                 Keywords(m);
             });
 
@@ -571,11 +602,13 @@ namespace MoonResidence.EditorTools
             Folder(Scenes);
             if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
             MakeScene("World", typeof(WorldDirector));
+            MakeScene("Orbit", typeof(OrbitDirector));
             MakeScene("Globe", typeof(GlobeDirector));
             EditorBuildSettings.scenes = new[]
             {
                 new EditorBuildSettingsScene(Scenes + "/Globe.unity", true),
                 new EditorBuildSettingsScene(Scenes + "/World.unity", true),
+                new EditorBuildSettingsScene(Scenes + "/Orbit.unity", true),
             };
         }
 

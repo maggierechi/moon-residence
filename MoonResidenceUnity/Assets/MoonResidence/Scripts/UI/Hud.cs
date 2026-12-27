@@ -20,11 +20,11 @@ namespace MoonResidence
             public Action(string label, System.Action onTap, bool primary = false) { Label = label; OnTap = onTap; Primary = primary; }
         }
 
-        VisualElement root, safe, title, hint, actions, info, drive, museum, fade;
-        Label hintText, infoTitle, infoSubtitle, infoBody, driveDistance, driveSpeed, museumCount, driveHelp;
-        Button titleGo, autopilotBtn, parkBtn, museumBack, infoClose;
+        VisualElement root, safe, title, hint, actions, info, drive, museum, orbit, fade;
+        Label hintText, infoTitle, infoSubtitle, infoBody, driveDistance, driveSpeed, museumCount, driveHelp, orbitWhere, orbitStats;
+        Button titleGo, titleIss, autopilotBtn, parkBtn, museumBack, infoClose, orbitLive, orbitView, orbitBack;
         Joystick joystick;
-        System.Action onTitleGo, onInfoClose, onAutopilot, onPark, onMuseumBack;
+        System.Action onTitleGo, onTitleIss, onInfoClose, onAutopilot, onPark, onMuseumBack, onOrbitLive, onOrbitView, onOrbitBack;
         Rect lastSafe;
 
         public Vector2 JoystickValue => joystick != null ? joystick.Value : Vector2.zero;
@@ -45,6 +45,7 @@ namespace MoonResidence
             BuildActions();
             BuildDrive();
             BuildMuseum();
+            BuildOrbit();
             BuildInfo();
             fade = Box(root, "mr-fade");
             fade.style.opacity = 0f;
@@ -88,6 +89,8 @@ namespace MoonResidence
             var spacer = Box(title, "mr-grow");
             titleGo = Btn(title, "Go home", () => onTitleGo?.Invoke(), true);
             titleGo.AddToClassList("mr-wide");
+            titleIss = Btn(title, "Visit the ISS", () => onTitleIss?.Invoke(), false);
+            titleIss.AddToClassList("mr-wide");
             Text(title, "mr-title-hint", "Drag to spin the Moon · tap your pod");
         }
 
@@ -131,6 +134,23 @@ namespace MoonResidence
             Box(museum, "mr-grow");
             var row = Box(museum, "mr-actions-row");
             museumBack = Btn(row, "Back to orbit", () => onMuseumBack?.Invoke(), false);
+        }
+
+        void BuildOrbit()
+        {
+            orbit = Box(safe, "mr-orbit");
+            var top = Box(orbit, "mr-drive-top", true);
+            top.AddToClassList("mr-card");
+            Text(top, "mr-stat-small", "INTERNATIONAL SPACE STATION");
+            orbitWhere = Text(top, "mr-stat-big", "");
+            orbitStats = Text(top, "mr-stat-small", "");
+            Text(orbit, "mr-drive-help", "Drag to look around · pinch to zoom out to the whole station");
+            Box(orbit, "mr-grow");
+            var row1 = Box(orbit, "mr-orbit-row");
+            orbitLive = Btn(row1, "Watch live from the ISS", () => onOrbitLive?.Invoke(), true);
+            var row2 = Box(orbit, "mr-actions-row");
+            orbitView = Btn(row2, "Watch from space", () => onOrbitView?.Invoke(), false);
+            orbitBack = Btn(row2, "Back to the Moon", () => onOrbitBack?.Invoke(), false);
         }
 
         void BuildInfo()
@@ -179,13 +199,15 @@ namespace MoonResidence
 
         public void ClearAll()
         {
-            Show(title, false); Show(hint, false); Show(info, false); Show(drive, false); Show(museum, false);
+            Show(title, false); Show(hint, false); Show(info, false); Show(drive, false); Show(museum, false); Show(orbit, false); OrbitOpen = false;
             actions.Clear();
         }
 
-        public void Title(bool show, System.Action onGo = null)
+        public void Title(bool show, System.Action onGo = null, System.Action onIss = null)
         {
             onTitleGo = onGo;
+            onTitleIss = onIss;
+            Show(titleIss, onIss != null);
             Show(title, show);
         }
 
@@ -240,6 +262,24 @@ namespace MoonResidence
         public void UpdateMuseum(int found, int total)
         {
             museumCount.text = found >= total ? $"All {total} discovered!" : $"Discovered {found} of {total} · tap the glowing markers";
+        }
+
+        public void Orbit(bool show, System.Action onLive = null, System.Action onView = null, System.Action onBack = null)
+        {
+            onOrbitLive = onLive;
+            onOrbitView = onView;
+            onOrbitBack = onBack;
+            OrbitOpen = show;
+            Show(orbit, show);
+        }
+
+        public bool OrbitOpen { get; private set; }
+
+        public void UpdateOrbit(string where, string stats, bool fromSpace)
+        {
+            orbitWhere.text = where;
+            orbitStats.text = stats;
+            orbitView.text = fromSpace ? "Ride along" : "Watch from space";
         }
 
         public IEnumerator Fade(float to, float seconds)

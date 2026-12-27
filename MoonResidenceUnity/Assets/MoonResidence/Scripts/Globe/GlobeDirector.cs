@@ -6,7 +6,7 @@ namespace MoonResidence
     /// <summary>
     /// The opening screen: the real Moon (NASA LRO colour map and LOLA relief) turning in space, Earth in the
     /// distance, and a glowing pin on your home in the Sea of Tranquility. Drag to spin, pinch to zoom,
-    /// tap the Moon or "Go home" to dive in.
+    /// tap the Moon or "Go home" to dive in, or "Visit the ISS" to fly to the space station above Earth.
     /// </summary>
     public class GlobeDirector : MonoBehaviour
     {
@@ -15,7 +15,7 @@ namespace MoonResidence
         const float Radius = 1f;
 
         Camera cam;
-        Transform moon, pin;
+        Transform moon, pin, earth;
         Quaternion spin;
         float distance = 3.4f, targetDistance = 3.4f;
         Vector2 velocity;
@@ -39,7 +39,7 @@ namespace MoonResidence
             pin.localPosition = Look.LatLon(HomeLat, HomeLon) * 1.005f;
             pin.localScale = Vector3.one * 0.0175f / Radius;
 
-            var earth = Look.Sphere("Earth", a ? a.earth : null, 0.9f, 96, 48).transform;
+            earth = Look.Sphere("Earth", a ? a.earth : null, 0.9f, 96, 48).transform;
             earth.position = new Vector3(-9f, 3.5f, 28f);
             earth.rotation = Quaternion.Euler(-10f, 160f, 23f);
 
@@ -49,7 +49,7 @@ namespace MoonResidence
             Place();
 
             Game.I.Hud.ClearAll();
-            Game.I.Hud.Title(true, GoHome);
+            Game.I.Hud.Title(true, GoHome, VisitIss);
         }
 
         void Update()
@@ -79,6 +79,32 @@ namespace MoonResidence
         {
             cam.transform.position = new Vector3(0f, 0f, -distance);
             cam.transform.rotation = Quaternion.identity;
+        }
+
+        void VisitIss()
+        {
+            if (!diving) StartCoroutine(FlyToEarth());
+        }
+
+        /// <summary>Turn toward Earth and race off to it; the Orbit scene takes over in the dark.</summary>
+        IEnumerator FlyToEarth()
+        {
+            diving = true;
+            Game.I.Hud.Title(false);
+            var p0 = cam.transform.position;
+            var r0 = cam.transform.rotation;
+            var target = earth.position;
+            for (float t = 0; t < 1f; t += Time.deltaTime / 2.4f)
+            {
+                float turn = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(t * 2f));
+                float go = Mathf.Clamp01((t - 0.3f) / 0.7f);
+                cam.transform.rotation = Quaternion.Slerp(r0, Quaternion.LookRotation(target - p0, Vector3.up), turn);
+                cam.transform.position = Vector3.Lerp(p0, target - (target - p0).normalized * 2.2f, go * go * go);
+                moon.rotation = spin = Quaternion.AngleAxis(-6f * Time.deltaTime, Vector3.up) * spin;
+                if (t > 0.75f && !Game.I.Switching) Game.I.Go(Stage.Orbit);
+                yield return null;
+            }
+            if (!Game.I.Switching) Game.I.Go(Stage.Orbit);
         }
 
         void GoHome()

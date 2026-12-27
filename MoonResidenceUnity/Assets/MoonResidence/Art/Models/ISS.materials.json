@@ -1,0 +1,238 @@
+{
+ "MR_IssBlanket": {
+  "alphaClip": false,
+  "baseColor": [
+   0.84,
+   0.79,
+   0.66,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.75,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssDark": {
+  "alphaClip": false,
+  "baseColor": [
+   0.13,
+   0.13,
+   0.15,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.3,
+  "normalStrength": 1.0,
+  "roughness": 0.6,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssGlass": {
+  "alphaClip": false,
+  "baseColor": [
+   0.02,
+   0.04,
+   0.07,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.3,
+  "normalStrength": 1.0,
+  "roughness": 0.05,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssGold": {
+  "alphaClip": false,
+  "baseColor": [
+   1.0,
+   0.74,
+   0.34,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 1.0,
+  "normalStrength": 1.0,
+  "roughness": 0.28,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssLight": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "doubleSided": false,
+  "emission": [
+   1.0,
+   0.95,
+   0.85
+  ],
+  "emissionStrength": 6.0,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.3,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssModule": {
+  "alphaClip": false,
+  "baseColor": [
+   0.86,
+   0.85,
+   0.82,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.55,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssRadiator": {
+  "alphaClip": false,
+  "baseColor": [
+   0.93,
+   0.93,
+   0.92,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.35,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssRing": {
+  "alphaClip": false,
+  "baseColor": [
+   0.62,
+   0.63,
+   0.66,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.6,
+  "normalStrength": 1.0,
+  "roughness": 0.4,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssRussian": {
+  "alphaClip": false,
+  "baseColor": [
+   0.8,
+   0.81,
+   0.78,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.0,
+  "normalStrength": 1.0,
+  "roughness": 0.6,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssSolar": {
+  "alphaClip": false,
+  "baseColor": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.45,
+  "normalStrength": 1.0,
+  "roughness": 0.32,
+  "source": {
+   "diff": "$REPO/MoonResidenceUnity/Assets/MoonResidence/Art/Textures/Generated/iss_solar_cells.png"
+  },
+  "tiling": [
+   0.25,
+   0.25
+  ],
+  "transparent": false
+ },
+ "MR_IssSolarBlue": {
+  "alphaClip": false,
+  "baseColor": [
+   0.07,
+   0.1,
+   0.22,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.5,
+  "normalStrength": 1.0,
+  "roughness": 0.3,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ },
+ "MR_IssTruss": {
+  "alphaClip": false,
+  "baseColor": [
+   0.58,
+   0.59,
+   0.61,
+   1.0
+  ],
+  "doubleSided": false,
+  "metallic": 0.7,
+  "normalStrength": 1.0,
+  "roughness": 0.4,
+  "source": {},
+  "tiling": [
+   1,
+   1
+  ],
+  "transparent": false
+ }
+}
